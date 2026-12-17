@@ -1,6 +1,6 @@
 # Artist & Fan Management System 🎤
 
-Hi, i am Stephenson, a passionate Java Backend Engineer. I build scalable and maintanable Spring Boot applications following clean architecture, spring design patterns and standard software development guidelines. Currently building a Spring Web app modeling a real artist/fan music and social like platform. I decoupled this project from a FullStack layered architecture to Full Backend to go deep on backend architecture design.
+Hi, i am Stephenson, a passionate Java Backend Engineer seeking Junior/Mid level Backend roles. I build scalable and maintanable Spring Boot applications following clean architecture, spring design patterns and standard software development guidelines. Currently building a Spring Web app modeling a real artist/fan music and social like platform. I decoupled this project from a FullStack layered architecture to Full Backend to go deep on backend architecture design.
 
 ## Stack
 
