@@ -25,6 +25,13 @@ That's also why the architecture leans the way it does — a fan following an ar
 publishing a song are the two core actions the whole system is designed around, which is why they're the
 first two events in the Kafka pipeline rather than an afterthought bolted on later.
 
+## Swagger Api Docs for the project
+![](https://github.com/user-attachments/assets/06f8eaa6-0336-41a0-9a8b-c3a0ae9e8e44)
+
+![](https://github.com/user-attachments/assets/5967a1fb-7015-4f6f-ba09-9bb93148517f)
+
+![](https://github.com/user-attachments/assets/d184d227-5f73-44ec-b479-0bb94058ac4f)
+
 ## Screnshot below showing working fan dashboard page (Dummy data), with table entries and user controller
 
 ![](https://github.com/user-attachments/assets/86d3951c-0eda-4ec6-9f03-3fb9edcf8e8f)
