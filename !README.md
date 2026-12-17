@@ -103,6 +103,7 @@ event flows, which is where this project is now.
 - [ ] Modular monolith package restructuring
 - [ ] Docker containerisation
 - [ ] Expanding JUnit 5 / Mockito test coverage across the service layer
+- [ ] Dockerize Spring Boot App
 
 
 ## Git workflow
