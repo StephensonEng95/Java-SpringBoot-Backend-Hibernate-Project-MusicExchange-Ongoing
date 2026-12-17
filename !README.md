@@ -1,8 +1,6 @@
 # Artist & Fan Management System 🎤
 
-Hi, i am Stephenson, a Backend-focused Engineer leaning to Full Stack. I build scalable and maintanabl Spring Boot applications following clean architecture, spring design patterns and standard software development guidelines. Currently building a Spring Web app modeling a real artist/fan music platform — artists publish
-songs, fans follow artists and get notified when they do. I built it to go deep on backend architecture
-and event-driven design, while also learning Full Stack in depth, not just to ship a CRUD app.
+Hi, i am Stephenson, a passionate Java Backend Engineer. I build scalable and maintanable Spring Boot applications following clean architecture, spring design patterns and standard software development guidelines. Currently building a Spring Web app modeling a real artist/fan music and social like platform. I decoupled this project from a FullStack layered architecture to Full Backend to go deep on backend architecture design.
 
 ## Stack
 
@@ -17,7 +15,7 @@ and event-driven design, while also learning Full Stack in depth, not just to sh
 
 ## Why I built this 
 
-The idea came out of a conversation with a producer friend of mine — I'm an artist myself, and we kept
+The idea came out of a conversation with a producer friend of mine. After actively brainstorming ideas, we kept
 running into the same gap: no clean way for fans to follow the artists they care about and actually get
 notified when something new drops, without it living inside a general-purpose social platform that wasn't
 built for that relationship specifically. My friend had the product instinct for what artists and fans
@@ -27,7 +25,7 @@ That's also why the architecture leans the way it does — a fan following an ar
 publishing a song are the two core actions the whole system is designed around, which is why they're the
 first two events in the Kafka pipeline rather than an afterthought bolted on later.
 
-## Screnshot below showing working fan dashboard page, with table entries and user controller
+## Screnshot below showing working fan dashboard page (Dummy data), with table entries and user controller
 
 ![](https://github.com/user-attachments/assets/86d3951c-0eda-4ec6-9f03-3fb9edcf8e8f)
 
@@ -87,11 +85,10 @@ event flows, which is where this project is now.
 
     src/main/resources/
     ├── db/migration/  # Flyway versioned SQL schema migration scripts
-    └── templates/     # Thymeleaf HTML view templates
+    
 
 ## Milesstones
 - [ ] Migrated role checks to Spring Security `@PreAuthorize`
-- [ ] Wired the Thymeleaf views to the backend (HTML's build)
 - [ ] Added following logic
 
 ## In progress
